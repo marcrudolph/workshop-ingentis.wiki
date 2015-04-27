@@ -1,3 +1,10 @@
+* Coding Styles
+* Grunt/Gulp
+* Komponenteneinheitlichkeit zwischen den Projekten
+* 3rd Parties einchecken vs. "live" referenzieren
+
+
+
 * Haskell vs. lowerCamel für Dateinamen -> color-picker.js vs. colorPicker.js  
   * Inkonsistentes Naming gibts in jedem Fall -> Konstruktoren bei Controllern, Verwendung von Direktiven, etc.
 * IIFEs verwenden -> https://github.com/johnpapa/angular-styleguide#iife / 
