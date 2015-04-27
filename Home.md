@@ -15,3 +15,4 @@
 * "src" oder "source" als Verzeichnisname?
 * Templates und zugehörige Direktiven nebeneinander ins selbe Verzeichnis
 * Technische Suffixe, wie z.B. "Ctrl" oder nicht?
+* Bindable Members Up Top -> https://github.com/johnpapa/angular-styleguide#bindable-members-up-top
