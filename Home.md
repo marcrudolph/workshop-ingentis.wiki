@@ -1,7 +1,9 @@
+* Projektstruktur
 * Coding Styles
 * Grunt/Gulp
 * Komponenteneinheitlichkeit zwischen den Projekten
 * 3rd Parties einchecken vs. "live" referenzieren
+* Testdriven vs. nicht
 
 
 
