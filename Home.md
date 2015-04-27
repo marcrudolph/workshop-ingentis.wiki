@@ -13,4 +13,5 @@
   * ng-annotate nutzen -> https://github.com/johnpapa/angular-styleguide#ng-annotate
   * Alternativ .$inject -> https://github.com/johnpapa/angular-styleguide#manually-identify-dependencies
 * "src" oder "source" als Verzeichnisname?
+* Templates und zugehörige Direktiven nebeneinander ins selbe Verzeichnis
 * Technische Suffixe, wie z.B. "Ctrl" oder nicht?
